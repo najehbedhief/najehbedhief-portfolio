@@ -8,7 +8,7 @@ const projects = [
     description:
       "A modern CDN management platform built with React and Node.js, focused on performance, file delivery and API-based services.",
     technologies: ["React", "Node.js", "REST API", "JavaScript"],
-    image: "src/assets/projects/1cdn.png",
+    image: "src/assets/projects/1cdn.webp",
     live: "https://1cdn.app/",
     github: "#",
   },
@@ -19,7 +19,7 @@ const projects = [
     description:
       "A complete learning management system API with authentication, courses, subscriptions, progress tracking and certificates.",
     technologies: ["React", "Node.js", "REST API", "JavaScript"],
-    image: "src/assets/projects/lumberjack.png",
+    image: "src/assets/projects/lumberjack.webp",
     live: "https://lum.galloni-si.com/",
     github: "#",
   },
@@ -30,7 +30,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/vitrolles--13.png",
+    image: "src/assets/projects/vitrolles--13.webp",
     live: "https://www.vitrolles13.fr/",
     github: "#",
   },
@@ -42,7 +42,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/etnafes-banner.png",
+    image: "src/assets/projects/etnafes-banner.webp",
     live: "https://etnafes.com/",
     github: "#",
   },
@@ -65,7 +65,7 @@ const projects = [
     description:
       "The BidHook Online Auction Platform is an advanced system designed to facilitate online auctions, product listings, bidding processes, and transaction management.",
     technologies: ["React", "TypeScript", "JavaScript"],
-    image: "src/assets/projects/fast-consulting-company.png",
+    image: "src/assets/projects/fast-consulting-company.webp",
     live: "https://fast-consulting-co.com/",
     github: "#",
   },
@@ -76,7 +76,7 @@ const projects = [
     description:
       "CA digital platform providing public services, local information, administrative resources, and community engagement tools for residents and businesses.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/cc-lacqorthez.png",
+    image: "src/assets/projects/cc-lacqorthez.webp",
     live: "https://www.cc-lacqorthez.fr/",
     github: "#",
   },
@@ -87,7 +87,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/dmp-mayotte.png",
+    image: "src/assets/projects/dmp-mayotte.webp",
     live: "https://dmp.mayotte.fr/",
     github: "#",
   },
@@ -98,7 +98,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "MySQL"],
-    image: "src/assets/projects/mws.png",
+    image: "src/assets/projects/mws.webp",
     live: "https://mws-services.com/",
     github: "#",
   },
@@ -120,7 +120,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/ramatuelle.png",
+    image: "src/assets/projects/ramatuelle.webp",
     live: "https://www.ramatuelle.fr/",
     github: "#",
   },
@@ -132,7 +132,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/paris-school.png",
+    image: "src/assets/projects/paris-school.webp",
     live: "https://www.parisschoolofeconomics.eu/",
     github: "#",
   },
@@ -143,7 +143,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/pb-ferjani.png",
+    image: "src/assets/projects/pb-ferjani.webp",
     live: "https://pbferjani.com/",
     github: "#",
   },
@@ -154,7 +154,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/ussel19.png",
+    image: "src/assets/projects/ussel19.webp",
     live: "https://www.ussel19.fr/",
     github: "#",
   },
@@ -165,7 +165,7 @@ const projects = [
     description:
       "A Laravel-based API for managing smart lists, meals and image uploads with a clean service-oriented architecture.",
     technologies: ["WordPress", "PHP", "Gutenberg", "ACF"],
-    image: "src/assets/projects/mairie-athis-mons.png",
+    image: "src/assets/projects/mairie-athis-mons.webp",
     live: "http://mairie-athis-mons.fr/",
     github: "#",
   },
@@ -176,7 +176,7 @@ const projects = [
       description:
         "Custom WordPress websites and solutions using advanced content management, custom fields and modern development practices.",
       technologies: ["WordPress", "PHP", "ACF", "Gutenberg"],
-      image: "/images/projects/wordpress.png",
+      image: "/images/projects/wordpress.webp",
       live: "#",
       github: "#",
     }, */
@@ -187,7 +187,7 @@ const projects = [
     description:
       "Responsive React applications with reusable components, API integration and modern frontend architecture.",
     technologies: ["React", "JavaScript", "Vite", "REST API"],
-    image: "/images/projects/react.png",
+    image: "/images/projects/react.webp",
     live: "#",
     github: "#",
   }, */
@@ -230,8 +230,12 @@ function Projects() {
               <div className="project-card-image">
                 {project.image ? (
                   <img
-                    src={projectImages[`/${project.image}`] || ""}
-                    alt={project.title}
+                    src={projectImages[`/${project.image}`]}
+                    alt={`${project.title} project screenshot`}
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="750"
                   />
                 ) : (
                   <div className="project-image-placeholder">
