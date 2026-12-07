@@ -35,7 +35,7 @@ const projects = [
     github: "#",
   },
 
-    {
+  {
     number: "03",
     title: "Etnafes",
     category: "Full Stack Development",
@@ -46,19 +46,19 @@ const projects = [
     live: "https://etnafes.com/",
     github: "#",
   },
-/*   {
-    number: "04",
-    title: "Bidhook",
-    category: "Frontend Development",
-    description:
-      "The BidHook Online Auction Platform is an advanced system designed to facilitate online auctions, product listings, bidding processes, and transaction management.",
-    technologies: ["React", "TypeScript", "JavaScript"],
-    image: "src/assets/projects/bidhook.jpeg",
-    live: "https://1cdn.app/",
-    github: "#",
-  }, */
+  /*   {
+      number: "04",
+      title: "Bidhook",
+      category: "Frontend Development",
+      description:
+        "The BidHook Online Auction Platform is an advanced system designed to facilitate online auctions, product listings, bidding processes, and transaction management.",
+      technologies: ["React", "TypeScript", "JavaScript"],
+      image: "src/assets/projects/bidhook.jpeg",
+      live: "https://1cdn.app/",
+      github: "#",
+    }, */
 
-    {
+  {
     number: "04",
     title: "FAST Consulting",
     category: "Frontend Development",
@@ -102,18 +102,18 @@ const projects = [
     live: "https://mws-services.com/",
     github: "#",
   },
-/*   {
-    number: "07",
-    title: "Power BI Dashboard",
-    category: "Data Analytics",
-    description:
-      "An interactive business intelligence dashboard transforming raw data into meaningful KPIs and visual insights.",
-    technologies: ["Power BI", "DAX", "Power Query", "SQL"],
-    image: "src/assets/projects/dashboard.jpg",
-    live: "#",
-    github: "#",
-  }, */
-    {
+  /*   {
+      number: "07",
+      title: "Power BI Dashboard",
+      category: "Data Analytics",
+      description:
+        "An interactive business intelligence dashboard transforming raw data into meaningful KPIs and visual insights.",
+      technologies: ["Power BI", "DAX", "Power Query", "SQL"],
+      image: "src/assets/projects/dashboard.jpg",
+      live: "#",
+      github: "#",
+    }, */
+  {
     number: "03",
     title: "Ramatuelle",
     category: "Backend Development",
@@ -125,7 +125,7 @@ const projects = [
     github: "#",
   },
 
-     {
+  {
     number: "03",
     title: "Paris School of Economics",
     category: "Backend Development",
@@ -136,7 +136,7 @@ const projects = [
     live: "https://www.parisschoolofeconomics.eu/",
     github: "#",
   },
-       {
+  {
     number: "03",
     title: "Batiment Ferjani",
     category: "Backend Development",
@@ -169,17 +169,17 @@ const projects = [
     live: "http://mairie-athis-mons.fr/",
     github: "#",
   },
-/*   {
-    number: "08",
-    title: "WordPress Solutions",
-    category: "CMS Development",
-    description:
-      "Custom WordPress websites and solutions using advanced content management, custom fields and modern development practices.",
-    technologies: ["WordPress", "PHP", "ACF", "Gutenberg"],
-    image: "/images/projects/wordpress.png",
-    live: "#",
-    github: "#",
-  }, */
+  /*   {
+      number: "08",
+      title: "WordPress Solutions",
+      category: "CMS Development",
+      description:
+        "Custom WordPress websites and solutions using advanced content management, custom fields and modern development practices.",
+      technologies: ["WordPress", "PHP", "ACF", "Gutenberg"],
+      image: "/images/projects/wordpress.png",
+      live: "#",
+      github: "#",
+    }, */
   /* {
     number: "09",
     title: "React Applications",
@@ -192,6 +192,15 @@ const projects = [
     github: "#",
   }, */
 ];
+
+const projectImages = import.meta.glob(
+  "/src/assets/projects/*",
+  {
+    eager: true,
+    query: "?url",
+    import: "default",
+  }
+);
 
 function Projects() {
   return (
@@ -221,7 +230,7 @@ function Projects() {
               <div className="project-card-image">
                 {project.image ? (
                   <img
-                    src={project.image}
+                    src={projectImages[`/${project.image}`] || ""}
                     alt={project.title}
                   />
                 ) : (
